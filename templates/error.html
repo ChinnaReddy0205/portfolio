@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>{{ code }} &middot; {{ title }} | Lagisetti Chinna Reddy</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="error-body">
+  <main class="error-page" id="main">
+    <a class="brand error-brand" href="{{ url_for('index') }}" aria-label="Back to portfolio home">
+      <span class="brand-mark" aria-hidden="true">CR</span>
+      <span class="brand-text">Chinna&nbsp;Reddy</span>
+    </a>
+    <p class="error-code" aria-hidden="true">{{ code }}</p>
+    <h1>{{ title }}</h1>
+    <p class="error-message">{{ message | safe }}</p>
+    <div class="error-actions">
+      <a class="btn btn-primary" href="{{ url_for('index') }}">Back to Home</a>
+      <a class="btn btn-ghost" href="{{ url_for('resume') }}">View Resume</a>
+    </div>
+  </main>
+</body>
+</html>

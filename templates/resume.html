@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume of Lagisetti Chinna Reddy — Computer Engineering student and aspiring software developer.">
+  <title>Resume | Lagisetti Chinna Reddy</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="resume-page">
+  <header class="resume-toolbar no-print">
+    <div class="container toolbar-inner">
+      <a class="brand" href="{{ url_for('index') }}" aria-label="Back to portfolio home">
+        <span class="brand-mark" aria-hidden="true">CR</span>
+        <span class="brand-text">Chinna&nbsp;Reddy</span>
+      </a>
+      <div class="toolbar-actions">
+        <a class="btn btn-ghost btn-sm" href="{{ url_for('index') }}">&larr; Back to Portfolio</a>
+        <a class="btn btn-ghost btn-sm" href="{{ url_for('static', filename='assets/Lagisetti_Chinna_Reddy_Resume.pdf') }}" download>Download PDF</a>
+        <button class="btn btn-primary btn-sm" type="button" id="print-resume">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2m-10 0v5h10v-5H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          Print / Save as PDF
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="resume-wrap container">
+    <article class="resume-sheet" aria-label="Resume of Lagisetti Chinna Reddy">
+      <header class="rs-header">
+        <h1>LAGISETTI CHINNA REDDY</h1>
+        <p class="rs-role">Computer Engineering Student &middot; Aspiring Software Developer</p>
+        <ul class="rs-contact">
+          <li><a href="mailto:Chinnalagisetti18@gmail.com">Chinnalagisetti18@gmail.com</a></li>
+          <li><a href="tel:+916281680979">6281680979</a></li>
+          <li><a href="https://github.com/ChinnaReddy0205" target="_blank" rel="noopener noreferrer">github.com/ChinnaReddy0205</a></li>
+        </ul>
+      </header>
+
+      <section class="rs-section">
+        <h2>Career Summary</h2>
+        <p>
+          Motivated Computer Engineering fresher seeking an entry-level software development role.
+          Interested in web development and building practical, user-focused applications using HTML, CSS,
+          JavaScript and related technologies. Eager to apply problem-solving, programming, debugging and
+          team collaboration skills while learning modern software development practices.
+        </p>
+      </section>
+
+      <section class="rs-section">
+        <h2>Technical Skills</h2>
+        <table class="rs-table">
+          <tbody>
+            <tr>
+              <th scope="row">Programming &amp; Web</th>
+              <td>HTML, CSS, JavaScript</td>
+            </tr>
+            <tr>
+              <th scope="row">Development</th>
+              <td>Responsive Web Design, Search &amp; Interactive UI</td>
+            </tr>
+            <tr>
+              <th scope="row">Core Skills</th>
+              <td>Java, Python</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="rs-section">
+        <h2>Projects</h2>
+        <div class="rs-project">
+          <h3>Life Link &ndash; Organ Donation Registration Platform</h3>
+          <ul>
+            <li>Developed a web-based platform concept for donor registration, organ selection and health-report submission.</li>
+            <li>Designed an interactive registration workflow with personal details, blood group, organ preferences and document-upload requirements.</li>
+            <li>Focused on organized donor information, organ-specific records, input validation and a user-friendly interface.</li>
+          </ul>
+        </div>
+        <div class="rs-project">
+          <h3>Library Management System</h3>
+          <ul>
+            <li>Built a browser-based library management application with modules for adding books, issuing books and returning books.</li>
+            <li>Implemented search, input validation, live updates and client-side storage to retain records across page refreshes.</li>
+            <li>Designed administrator and student-oriented workflows for managing books and viewing availability.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="rs-section">
+        <h2>Education</h2>
+        <ul class="rs-edu">
+          <li>
+            <strong>Diploma &ndash; VEMU Institute of Technology</strong>
+            <span class="rs-meta">2024 &ndash; Pursuing</span>
+            <span class="rs-detail">Computer Engineering &middot; Score: 82.5</span>
+          </li>
+          <li>
+            <strong>School &ndash; Sarada High School</strong>
+            <span class="rs-meta">2024</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="rs-section">
+        <h2>Certifications</h2>
+        <ul class="rs-edu">
+          <li>
+            <strong>Gen AI &ndash; Saivika Groups</strong>
+            <span class="rs-meta">2026</span>
+          </li>
+        </ul>
+      </section>
+    </article>
+
+    <p class="resume-hint no-print">
+      Tip: use <strong>Print / Save as PDF</strong> (or Ctrl+P) and choose &ldquo;Save as PDF&rdquo; to export this page as a clean one-page resume.
+    </p>
+  </main>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
